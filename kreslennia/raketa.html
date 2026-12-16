@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#0b3d91}
+text{font-family:"DejaVu Sans Mono",monospace;fill:#e8f1ff}
+.t{font-size:22px}.s{font-size:17px}.b{font-weight:bold}
+.l{stroke:#e8f1ff;stroke-width:2.5;fill:none}
+.th{stroke:#e8f1ff;stroke-width:1.5;fill:none}
+.d{stroke:#e8f1ff;stroke-width:1.5;stroke-dasharray:8 6;fill:none}
+</style></head><body>
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#2a5db0" stroke-width="1" fill="none"/></pattern>
+<pattern id="g2" width="200" height="200" patternUnits="userSpaceOnUse"><path d="M200 0H0V200" stroke="#3a6fc4" stroke-width="1.5" fill="none"/></pattern>
+<marker id="a" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><circle cx="5" cy="5" r="3" fill="#e8f1ff"/></marker>
+<marker id="ar" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto-start-reverse"><path d="M0 0L12 6L0 12z" fill="#e8f1ff"/></marker>
+</defs>
+<rect width="1920" height="1080" fill="url(#g)"/><rect width="1920" height="1080" fill="url(#g2)"/>
+<rect x="30" y="30" width="1860" height="1020" class="l"/>
+<rect x="40" y="40" width="1840" height="1000" class="th"/>
+
+<text x="80" y="110" style="font-size:48px" class="b">ПРОЄКТ «КУКУРУДЗНИК-3000»</text>
+<text x="80" y="150" class="t">Балістична ракета побутова, модель «Ну майже»  ·  Аркуш 1 з 1 (другий з'їв пес)</text>
+
+<!-- rocket body -->
+<g transform="translate(0,40)">
+<path class="l" d="M420 440 H1450 Q1640 440 1720 520 Q1640 600 1450 600 H420 Z"/>
+<!-- nozzle -->
+<path class="l" d="M420 470 L340 440 L340 600 L420 570"/>
+<!-- smoke puffs -->
+<circle cx="300" cy="500" r="22" class="d"/><circle cx="260" cy="540" r="28" class="d"/><circle cx="215" cy="495" r="18" class="d"/>
+<!-- fins -->
+<path class="l" d="M430 440 L380 330 L560 440"/>
+<path class="l" d="M430 600 L380 710 L560 600"/>
+<!-- sections -->
+<line x1="650" y1="440" x2="650" y2="600" class="l"/>
+<line x1="920" y1="440" x2="920" y2="600" class="l"/>
+<line x1="1180" y1="440" x2="1180" y2="600" class="l"/>
+<line x1="1450" y1="440" x2="1450" y2="600" class="l"/>
+<!-- rivets -->
+<g fill="#e8f1ff"><circle cx="660" cy="452" r="3"/><circle cx="660" cy="588" r="3"/><circle cx="930" cy="452" r="3"/><circle cx="930" cy="588" r="3"/><circle cx="1190" cy="452" r="3"/><circle cx="1190" cy="588" r="3"/></g>
+<!-- tank contents -->
+<path class="d" d="M670 520 Q720 500 770 520 T880 520"/>
+<path class="d" d="M940 520 Q990 540 1040 520 T1160 520"/>
+<!-- the button -->
+<circle cx="1315" cy="520" r="30" class="l"/><circle cx="1315" cy="520" r="18" fill="#ff5a5a" stroke="#e8f1ff" stroke-width="2"/>
+<!-- antenna -->
+<path class="l" d="M1560 440 L1580 360"/><path class="th" d="M1565 375 q15 -15 30 0 M1558 360 q22 -25 44 0"/>
+<!-- sticker -->
+<rect x="1470" y="505" width="120" height="30" rx="4" class="th"/><text x="1478" y="527" class="s">ЛАЙК ↑</text>
+
+<!-- callouts top -->
+<g class="th" marker-start="url(#a)">
+<path d="M780 470 L760 300 H600"/>
+<path d="M1050 470 L1070 300 H1180"/>
+<path d="M1580 360 L1620 260 H1660"/>
+<path d="M1680 520 L1780 380"/>
+</g>
+<text x="400" y="250" class="t">Бак №1: БОРЩ</text><text x="400" y="275" class="s">(окисник, зі сметаною)</text>
+<text x="1080" y="250" class="t">Бак №2: КОМПОТ</text><text x="1080" y="275" class="s">(пальне, вишневий)</text>
+<text x="1630" y="215" class="t">Wi-Fi антена</text><text x="1630" y="240" class="s">пароль: 12345678</text>
+<text x="1650" y="350" class="t">Обтічник</text><text x="1650" y="375" class="s">(бабусина каструля)</text>
+
+<!-- callouts bottom -->
+<g class="th" marker-start="url(#a)">
+<path d="M330 560 L250 760 H180"/>
+<path d="M520 580 L560 760 H620"/>
+<path d="M1315 550 L1300 760 H1240"/>
+
+</g>
+<text x="100" y="790" class="t">Двигун на квасі</text><text x="100" y="815" class="s">3 кінські сили (кінь Петро)</text>
+<text x="560" y="790" class="t">Стабілізатори з ДСП</text><text x="560" y="815" class="s">(від шафи-купе)</text>
+<text x="1080" y="790" class="t">Кнопка «НЕ ЧІПАТИ»</text><text x="1080" y="815" class="s">(чіпали. нічого не сталось)</text>
+<text x="1195" y="430" class="s">Відсік для сала</text>
+
+<!-- dimension line -->
+<line x1="340" y1="660" x2="1720" y2="660" class="th" marker-start="url(#ar)" marker-end="url(#ar)" transform="translate(0,0)"/>
+<rect x="830" y="645" width="400" height="30" fill="#0b3d91"/>
+<text x="845" y="668" class="t">≈ 7 батонів (нарізних)</text>
+<line x1="1760" y1="440" x2="1760" y2="600" class="th" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="1772" y="528" class="s">2 коти</text>
+</g>
+
+<!-- notes -->
+<text x="80" y="900" class="t b">ПРИМІТКИ:</text>
+<text x="80" y="930" class="s">1. Дальність польоту: до сусіда (якщо вітер попутний).</text>
+<text x="80" y="955" class="s">2. Навігація: «Біля АТБ повернути ліворуч».</text>
+<text x="80" y="980" class="s">3. Креслення вигадане. Ракета не полетить. Навіть не пробуйте.</text>
+
+<!-- title block -->
+<g transform="translate(1180,870)">
+<rect width="680" height="150" class="l"/>
+<line x1="0" y1="50" x2="680" y2="50" class="th"/><line x1="0" y1="100" x2="680" y2="100" class="th"/>
+<line x1="340" y1="0" x2="340" y2="150" class="th"/>
+<text x="15" y="33" class="s">Креслив: Кум Василь</text>
+<text x="355" y="33" class="s">Перевірив: ніхто</text>
+<text x="15" y="83" class="s">Масштаб: на око</text>
+<text x="355" y="83" class="s">Дата: колись у вівторок</text>
+<text x="15" y="133" class="s">Матеріал: що було в гаражі</text>
+<text x="355" y="133" class="s">Бюджет: 47 грн + скотч</text>
+</g>
+</svg></body></html>
